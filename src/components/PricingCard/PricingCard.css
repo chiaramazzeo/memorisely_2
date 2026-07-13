@@ -5,11 +5,45 @@
     display: flex;
     flex-direction: column;
     min-height: 380px;
-    background-color: #f2f1ed;
+    background-color: var(--color-bg-card);
     border-radius: 4px;
     padding: 16px;
     width: 320px;
     flex-shrink: 0;
+}
+
+.card--pro {
+    background-color: var(--color-bg-card-pro);
+}
+
+.card--pro .card-title,
+.card--pro .features-list li,
+.card--pro .checkmark {
+    color: var(--color-text-pro);
+}
+
+.card--pro .card-price,
+.card--pro .card-price-amount,
+.card--pro .card-price-period,
+.card--pro .includes-text {
+    color: var(--color-text-muted-pro);
+}
+
+.card--enterprise {
+    background-color: var(--color-bg-card-enterprise);
+}
+
+.card--enterprise .card-title,
+.card--enterprise .features-list li,
+.card--enterprise .checkmark {
+    color: var(--color-text-enterprise);
+}
+
+.card--enterprise .card-price,
+.card--enterprise .card-price-amount,
+.card--enterprise .card-price-period,
+.card--enterprise .includes-text {
+    color: var(--color-text-muted-enterprise);
 }
 
 .card-top {

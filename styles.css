@@ -1,3 +1,19 @@
+:root {
+    --color-text: #26251e;
+    --color-text-muted: rgba(38, 37, 30, 0.5);
+    --color-bg-card: #f2f1ed;
+    --color-bg-card-pro: #d4dff5;
+    --color-text-pro: #1e2d4a;
+    --color-text-muted-pro: rgba(30, 45, 74, 0.55);
+    --color-accent-pro: #2d5098;
+    --color-accent-pro-hover: #3560ad;
+    --color-bg-card-enterprise: #f5d6d1;
+    --color-text-enterprise: #4a231f;
+    --color-text-muted-enterprise: rgba(74, 35, 31, 0.55);
+    --color-accent-enterprise: #a0332b;
+    --color-accent-enterprise-hover: #b83d34;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -27,11 +43,45 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 380px;
-    background-color: #f2f1ed;
+    background-color: var(--color-bg-card);
     border-radius: 4px;
     padding: 16px;
     width: 320px;
     flex-shrink: 0;
+}
+
+.card--pro {
+    background-color: var(--color-bg-card-pro);
+}
+
+.card--pro .card-title,
+.card--pro .features-list li,
+.card--pro .checkmark {
+    color: var(--color-text-pro);
+}
+
+.card--pro .card-price,
+.card--pro .card-price-amount,
+.card--pro .card-price-period,
+.card--pro .includes-text {
+    color: var(--color-text-muted-pro);
+}
+
+.card--enterprise {
+    background-color: var(--color-bg-card-enterprise);
+}
+
+.card--enterprise .card-title,
+.card--enterprise .features-list li,
+.card--enterprise .checkmark {
+    color: var(--color-text-enterprise);
+}
+
+.card--enterprise .card-price,
+.card--enterprise .card-price-amount,
+.card--enterprise .card-price-period,
+.card--enterprise .includes-text {
+    color: var(--color-text-muted-enterprise);
 }
 
 .card-top {
@@ -122,12 +172,38 @@ body {
     color: #fff;
 }
 
+.download-button.secondary {
+    background-color: transparent;
+    border: 1px solid #333;
+    color: #333;
+}
+
 .download-button.primary:hover {
     background-color: #333;
 }
 
 .download-button.primary:active {
     background-color: #333;
+}
+
+.download-button.pro {
+    background-color: var(--color-accent-pro);
+    color: #f8f9fc;
+}
+
+.download-button.pro:hover,
+.download-button.pro:active {
+    background-color: var(--color-accent-pro-hover);
+}
+
+.download-button.enterprise {
+    background-color: var(--color-accent-enterprise);
+    color: #faf8f7;
+}
+
+.download-button.enterprise:hover,
+.download-button.enterprise:active {
+    background-color: var(--color-accent-enterprise-hover);
 }
 
 .page-label {

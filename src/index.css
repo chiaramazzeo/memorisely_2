@@ -3,6 +3,22 @@
 /* Things like resets, body defaults, and fonts belong here */
 /* Component-specific styles live in their own CSS files (e.g. Button.css) */
 
+:root {
+    --color-text: #26251e;
+    --color-text-muted: rgba(38, 37, 30, 0.5);
+    --color-bg-card: #f2f1ed;
+    --color-bg-card-pro: #d4dff5;
+    --color-text-pro: #1e2d4a;
+    --color-text-muted-pro: rgba(30, 45, 74, 0.55);
+    --color-accent-pro: #2d5098;
+    --color-accent-pro-hover: #3560ad;
+    --color-bg-card-enterprise: #f5d6d1;
+    --color-text-enterprise: #4a231f;
+    --color-text-muted-enterprise: rgba(74, 35, 31, 0.55);
+    --color-accent-enterprise: #a0332b;
+    --color-accent-enterprise-hover: #b83d34;
+}
+
 * {
     margin: 0;
     padding: 0;
