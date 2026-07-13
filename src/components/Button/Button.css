@@ -36,3 +36,23 @@
 .download-button.primary:active {
     background-color: #333;
 }
+
+.download-button.pro {
+    background-color: var(--color-accent-pro);
+    color: #f8f9fc;
+}
+
+.download-button.pro:hover,
+.download-button.pro:active {
+    background-color: var(--color-accent-pro-hover);
+}
+
+.download-button.enterprise {
+    background-color: var(--color-accent-enterprise);
+    color: #faf8f7;
+}
+
+.download-button.enterprise:hover,
+.download-button.enterprise:active {
+    background-color: var(--color-accent-enterprise-hover);
+}
