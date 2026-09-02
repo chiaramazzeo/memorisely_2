@@ -1,0 +1,17 @@
+{
+  "name": "HTML vs JSX — Pricing card",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "vite-dev",
+      "command": "npm run dev -- --host 0.0.0.0 --port 5173",
+      "description": "Vite dev server for the React/JSX pricing app (served from the src/ root). Open http://localhost:5173/ to view."
+    }
+  ],
+  "ports": [
+    {
+      "name": "vite-dev",
+      "port": 5173
+    }
+  ]
+}
